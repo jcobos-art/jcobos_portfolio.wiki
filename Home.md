@@ -9,10 +9,10 @@ Para editar el contenido de la web se puede hacer directamente desde github o de
 
 * [`assets/`](https://github.com/jcobos-art/jcobos_portfolio/tree/main/assets): contiene algunas imágenes (dentro de la carpeta `/assets/media`) y estilos de css que se utilizan para cambiar la manera en que se ve el sitio (dentro de la carpeta /assets/scss -aunque no creoq ue lo toques)
 * **[`config/_default`](https://github.com/jcobos-art/jcobos_portfolio/tree/main/config/_default)**: esta carpeta contiene la configuración del sitio, como el nombre de la web, colores principales, menús... Son importantes los siguientes archivos:
-  * `[config.yaml](https://github.com/jcobos-art/jcobos_portfolio/blob/main/config/_default/config.yaml)`: contiene varias configuraciones importantes pero que no creo que necesites cambiar.
- * `[languages.yaml](https://github.com/jcobos-art/jcobos_portfolio/blob/main/config/_default/languages.yaml)`: para añadir idiomas adicionales. Lo he configurado para que el idioma por defecto sea el español, y solo tenga ese idioma. No creo que lo toques más.
- * `[menus.yaml](https://github.com/jcobos-art/jcobos_portfolio/blob/main/config/_default/menus.yaml)`: controlas los textos y enlaces que aparecen en el menú superior.
- *`[params.yaml](https://github.com/jcobos-art/jcobos_portfolio/blob/main/config/_default/params.yaml)`: configuraciones para cambiar parte de cómo se ve la web.
+  * [`config.yaml`](https://github.com/jcobos-art/jcobos_portfolio/blob/main/config/_default/config.yaml): contiene varias configuraciones importantes pero que no creo que necesites cambiar.
+ * [`languages.yaml`](https://github.com/jcobos-art/jcobos_portfolio/blob/main/config/_default/languages.yaml): para añadir idiomas adicionales. Lo he configurado para que el idioma por defecto sea el español, y solo tenga ese idioma. No creo que lo toques más.
+ * [`menus.yaml`](https://github.com/jcobos-art/jcobos_portfolio/blob/main/config/_default/menus.yaml): controlas los textos y enlaces que aparecen en el menú superior.
+ *[`params.yaml`](https://github.com/jcobos-art/jcobos_portfolio/blob/main/config/_default/params.yaml): configuraciones para cambiar parte de cómo se ve la web.
 * **[`content`](https://github.com/jcobos-art/jcobos_portfolio/tree/main/content)**: esta carpeta contiene todo el contenido y es la que seguramente más vas a usar. Dentro de esa carpeta hay varias subcarpetas, una por tipo de contenido. Cada tipo de contenido tiene unas propiedades distintas y se visualiza en zonas concretas de la web. Para esta web solo usamos los siguientes tipos de contenido:
   * Work (`/content/work`): pensada para colgar las obras de Javier. Lo más importante es que cuando subas una imagen, tiene que haber una que se llame `featured.png` o `featured.jpg`, que es la que se mostrará de forma destacada en el portfolio
   * Page: son páginas sueltas.
