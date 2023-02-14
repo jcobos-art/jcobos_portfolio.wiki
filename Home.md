@@ -22,7 +22,7 @@ Para editar el contenido de la web se puede hacer directamente desde github o de
 
 ## Editar menús
 
-Edita el archivo `[config/_default/menus.yaml](https://github.com/jcobos-art/jcobos_portfolio/blob/main/config/_default/menus.yaml)`. Copia la estructura que hay y modificala teniendo cuidado en mantener el mismo número de espacios en blanco para indentar las entradas. El orden va en función del número de weight y, a mismo número, orden alfabético.
+Edita el archivo [`config/_default/menus.yaml`](https://github.com/jcobos-art/jcobos_portfolio/blob/main/config/_default/menus.yaml). Copia la estructura que hay y modificala teniendo cuidado en mantener el mismo número de espacios en blanco para indentar las entradas. El orden va en función del número de weight y, a mismo número, orden alfabético.
 
 ## Añadir obras
 
