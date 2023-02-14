@@ -31,4 +31,7 @@ Desde la administración web:
 1. Accede a https://jcobos.netlify.app/admin
 2. Haz clic en Works
 3. Crea una nueva
-4. Rellena los campos del lateral izquierdo. Solo el título es obligatorio. Cuando subas la imagen que quieras que se vea en la portada, asegúrate de que se llama `featured.png` o `featured.jpg`. Si quieres añadir más, ponlas dentro del body.
+4. Rellena los campos del lateral izquierdo. Solo el título es obligatorio. Ten presente lo siguiente:
+  1. Cuando subas la imagen que quieras que se vea en la portada, asegúrate de que se llama `featured.png` o `featured.jpg`. 
+  2. Si quieres añadir más, ponlas dentro del body.
+  3. Añade una o más etiquetas en "tags". Eso servirá para poder tener un filtro en la portada (documentar luego)
